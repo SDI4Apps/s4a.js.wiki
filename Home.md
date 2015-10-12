@@ -7,11 +7,6 @@
 
 ## How to setup build environment
 * Install latest version of Node
-* Install jslint
-
-    npm -a install --save jslint
-
-* Install closurecompiler
-
-    npm -g install closurecompiler
+* Install jslint `npm -a install --save jslint`
+* Install closurecompiler `npm -g install closurecompiler`
    
