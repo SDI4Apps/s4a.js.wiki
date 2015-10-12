@@ -7,6 +7,7 @@
 
 ## How to setup build environment
 * Install latest version of Node
+* Install grunt client: `npm install -g grunt-cli`
 * Install jslint `npm -a install --save jslint`
 * Install closurecompiler `npm -g install closurecompiler`
    
