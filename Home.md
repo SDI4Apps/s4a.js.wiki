@@ -7,7 +7,7 @@
 
 ## Coding style
 
-s4a.js follows [Google's JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), with two exeptions:
+s4a.js follows [Google's JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), with some exceptions:
 - checkAnnotations: Added extra params `file`, `overview`, `fileoverview`, `private`, `abstract` and `readonly`
 - disallowMultipleVarDecl: Allow declarations where all variables are not defined
 - maximumLineLength: 110
