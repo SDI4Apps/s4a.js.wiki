@@ -8,8 +8,10 @@
 ## Coding style
 
 s4a.js follows [Google's JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), with two exeptions:
-- Maximun line lenght: 120
-- Indendation: 4 spaces
+- checkAnnotations: Added extra params `file`, `overview`, `fileoverview`, `private`, `abstract` and `readonly`
+- disallowMultipleVarDecl: Allow declarations where all variables are not defined
+- maximumLineLength: 110
+- validateIndentation: 4 spaces
 
 We are using [jshint](https://github.com/gruntjs/grunt-contrib-jshint) to check the code for any bugs or errors and [jscs](https://github.com/jscs-dev/grunt-jscs) to enforce the coding style. The style guides are stored in two files on the root folder, `.jshintrc` (used by jshint) and `google.json` (used by jscs). Jscs is configured to autofix code style violations when possible.
 
