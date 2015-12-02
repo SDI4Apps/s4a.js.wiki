@@ -7,7 +7,7 @@
 
 ## Coding style
 
-S4ajs-client follows [Google's JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), with two exeptions:
+s4a.js follows [Google's JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), with two exeptions:
 - Maximun line lenght: 120
 - Indendation: 4 spaces
 
